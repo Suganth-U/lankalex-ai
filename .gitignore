@@ -29,3 +29,6 @@ qdrant_storage/
 .DS_Store
 .idea/
 .vscode/
+
+# Netlify CLI local state
+.netlify/
