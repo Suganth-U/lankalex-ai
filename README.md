@@ -4,6 +4,10 @@ Ask questions about Sri Lankan Acts, gazettes and government guides in **සි�
 
 LankaLex is a multilingual Retrieval-Augmented Generation (RAG) system. It answers only from the documents it has indexed, and says so when they don't cover a question.
 
+**Live demo:** https://lankalex-ai.netlify.app (sample answers until the backend is deployed)
+
+[![CI](https://github.com/Suganth-U/lankalex-ai/actions/workflows/ci.yml/badge.svg)](https://github.com/Suganth-U/lankalex-ai/actions/workflows/ci.yml)
+
 > **Status: Day 1 of 10.** The UI and API contract are in place, and the API returns a clearly labelled sample answer. Document ingestion, retrieval and answer generation land on Days 3–6. See the [10-day roadmap](docs/ROADMAP.md).
 
 ## Features
