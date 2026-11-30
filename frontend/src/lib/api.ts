@@ -1,4 +1,5 @@
 import type { ChatResponse, ChatTurn, Language } from '../types'
+import { DEMO_MODE, demoAnswer } from './demo'
 
 const BASE_URL: string = import.meta.env.VITE_API_URL ?? '/api'
 
@@ -20,6 +21,8 @@ export interface AskRequest {
 }
 
 export async function askQuestion(body: AskRequest, signal?: AbortSignal): Promise<ChatResponse> {
+  if (DEMO_MODE) return demoAnswer(body.language, signal)
+
   let res: Response
   try {
     res = await fetch(`${BASE_URL}/chat`, {
